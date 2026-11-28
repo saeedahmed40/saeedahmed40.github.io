@@ -9,7 +9,7 @@
     <meta name="description"
         content="Saeed Ahmed: First Class Honours cybersecurity graduate and MRes researcher in crypto-fraud prevention, with hands-on experience in Microsoft 365 security, network segmentation and incident response.">
     <meta name="keywords"
-        content="Cybersecurity, Portfolio, Research, Saeed Ahmed, Threat Management, Incident Response, Social Engineering, SecOps">
+        content="Cybersecurity, Portfolio, Research, Saeed Ahmed, Threat Management, Incident Response, Social Engineering, SecOps, CISSP">
     <meta name="author" content="Saeed Ahmed">
     <meta name="robots" content="index, follow">
 
@@ -576,6 +576,205 @@
             border-radius: 50%;
         }
 
+        /* CISSP Readiness Module */
+        .cissp-header-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            border-bottom: 2px solid rgba(27, 202, 50, 0.3);
+            padding-bottom: 0.65rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cissp-header-row h2 {
+            margin-bottom: 0;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .cissp-grid {
+            display: grid;
+            grid-template-columns: 1.45fr 1fr;
+            gap: 1.5rem;
+        }
+
+        @media (max-width: 860px) {
+            .cissp-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .cissp-card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: var(--font-family-mono);
+            font-size: 0.78rem;
+            color: var(--dim-text);
+            margin-bottom: 0.65rem;
+        }
+
+        .cissp-card-meta .tag {
+            color: var(--primary-accent);
+            font-weight: 700;
+        }
+
+        .cissp-radar-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            margin-bottom: 0;
+        }
+
+        .cissp-radar-wrapper {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0.5rem 0;
+        }
+
+        svg#cisspRadar {
+            width: 100%;
+            max-width: 520px;
+            height: auto;
+            overflow: visible;
+        }
+
+        .cissp-radar-web,
+        .cissp-radar-axis {
+            fill: none;
+            stroke: #2f2f2f;
+            stroke-width: 1;
+        }
+
+        .cissp-radar-polygon {
+            fill: rgba(27, 202, 50, 0.22);
+            stroke: var(--primary-accent);
+            stroke-width: 2;
+            filter: drop-shadow(0 0 8px rgba(27, 202, 50, 0.25));
+        }
+
+        .cissp-radar-node {
+            fill: #111;
+            stroke: var(--primary-accent);
+            stroke-width: 2.2;
+            cursor: pointer;
+            transition: r 0.15s ease, fill 0.15s ease;
+        }
+
+        .cissp-radar-node:hover,
+        .cissp-radar-node.active {
+            fill: var(--primary-accent);
+            r: 6;
+        }
+
+        .cissp-domain-title {
+            font-family: var(--font-family-body);
+            font-size: 11px;
+            font-weight: 500;
+            fill: var(--light-text);
+            cursor: pointer;
+        }
+
+        .cissp-domain-title:hover {
+            fill: var(--primary-accent);
+        }
+
+        .cissp-domain-score {
+            font-family: var(--font-family-mono);
+            font-size: 10.5px;
+            font-weight: 700;
+            fill: var(--primary-accent);
+        }
+
+        .cissp-metrics-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            justify-content: space-between;
+        }
+
+        .cissp-metrics-stack .project-card {
+            margin-bottom: 0;
+            padding: 1.35rem;
+        }
+
+        .cissp-metric-value {
+            font-family: var(--font-family-mono);
+            font-size: 1.55rem;
+            font-weight: 700;
+            color: var(--light-text);
+            margin: 0.1rem 0;
+        }
+
+        .cissp-metric-value .accent {
+            color: var(--primary-accent);
+        }
+
+        .cissp-metric-value .unit {
+            font-size: 0.9rem;
+            color: var(--dim-text);
+            font-weight: 400;
+        }
+
+        .cissp-metric-sub {
+            font-family: var(--font-family-mono);
+            font-size: 0.76rem;
+            color: var(--secondary-text);
+            margin-bottom: 0.75rem;
+        }
+
+        .cissp-progress-track {
+            width: 100%;
+            height: 22px;
+            background-color: #0e0e0e;
+            border: 1px solid #333;
+            border-radius: 4px;
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 0.55rem;
+        }
+
+        .cissp-progress-fill {
+            height: 100%;
+            background-color: var(--primary-accent);
+            box-shadow: 0 0 12px var(--accent-glow);
+            transition: width 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            padding-right: 0.5rem;
+        }
+
+        .cissp-pct-inside {
+            font-family: var(--font-family-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: #0b1c0e;
+        }
+
+        .cissp-pct-outside {
+            position: absolute;
+            right: 0.6rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-family: var(--font-family-mono);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--primary-accent);
+        }
+
+        .cissp-timeline-meta {
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--font-family-mono);
+            font-size: 0.75rem;
+            color: var(--dim-text);
+        }
+
         /* Expanders & Academic Tables */
         details {
             margin-top: 1rem;
@@ -850,6 +1049,7 @@
             <a href="#skills" class="btn btn-sm">_skills</a>
             <a href="#education" class="btn btn-sm">_education</a>
             <a href="#credentials" class="btn btn-sm">_certs</a>
+            <a href="#cissp" class="btn btn-sm">_cissp</a>
             <a href="#experience" class="btn btn-sm">_experience</a>
             <a href="#research" class="btn btn-sm">_research</a>
             <a href="#lecture" class="btn btn-sm">_lecture</a>
@@ -1172,6 +1372,123 @@
                 </div>
                 <div style="text-align: center;">
                     <a href="https://www.credly.com/users/saeedahmed40/badges" class="btn btn-primary" target="_blank" rel="noopener noreferrer">credly://view_full_transcript</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CISSP Readiness Section -->
+        <section class="content-section" id="cissp">
+            <div class="section-header">
+                <div class="section-cmd">
+                    <span class="prompt-user">Saeed</span>:~$ <span>./audit_cissp_readiness --live-timeline</span>
+                </div>
+                <div class="terminal-dots">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                </div>
+            </div>
+            <div class="section-content">
+                <div class="cissp-header-row">
+                    <h2>CISSP Profile</h2>
+                    <span class="card-status" title="1-Year Waiver via First-Class BSc (Hons) Applied Cyber Security & CompTIA Security+">
+                        WAIVER_ACTIVE: +1.00 YR (BSc / Sec+)
+                    </span>
+                </div>
+
+                <div class="cissp-grid">
+                    <!-- Left Column: 8-Domain Radar Chart -->
+                    <article class="project-card cissp-radar-card">
+                        <div class="cissp-card-meta">
+                            <span>[01] CBK 8-DOMAIN MATRIX</span>
+                            <span class="tag">CLICK_NODE_TO_INSPECT</span>
+                        </div>
+
+                        <div class="cissp-radar-wrapper">
+                            <svg id="cisspRadar" viewBox="-140 -55 580 410" role="img" aria-label="CISSP 8-Domain Radar Chart"></svg>
+                        </div>
+
+                        <div class="notice-box" style="margin: 0.5rem 0 0 0;">
+                            <div id="cisspInspectorTitle" style="font-weight: 700; color: var(--primary-accent); margin-bottom: 0.25rem;">
+                                [D1] Security &amp; Risk Management — 85%
+                            </div>
+                            <div id="cisspInspectorDesc" style="font-family: var(--font-family-body); font-size: 0.88rem; color: var(--secondary-text);">
+                                Mapped internal policies, incident procedures, and controls to Cyber Essentials and ISO/IEC 27001 at Mortgage Lane, plus NIST CSF risk assessments and public security advisory.
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Right Column: Dynamic Timeline & Eligibility -->
+                    <div class="cissp-metrics-stack">
+                        <!-- Card 1: Live Experience Clock (Includes 1.00 Yr BSc Waiver) -->
+                        <article class="project-card">
+                            <div class="cissp-card-meta">
+                                <span><span class="terminal-dot-status" style="width: 7px; height: 7px; margin-right: 5px;"></span>[02] ACCRUED EXPERIENCE</span>
+                                <button type="button" class="btn btn-sm" id="cisspCreditToggle" style="padding: 2px 7px; font-size: 0.7rem;" title="Include USW Cyber Clinic FTE equivalent (2022–2025)">
+                                    +USW Clinic: OFF
+                                </button>
+                            </div>
+
+                            <div class="cissp-metric-value">
+                                <span class="accent" id="cisspAccruedYears">1.53</span> / 5.00 <span class="unit">YEARS</span>
+                            </div>
+                            <div class="cissp-metric-sub">
+                                1.00 Yr BSc Waiver + Live Mortgage Lane Tenure (60.0 Mos)
+                            </div>
+
+                            <div class="cissp-progress-track">
+                                <div class="cissp-progress-fill" id="cisspTenureBar" style="width: 30.6%;">
+                                    <span class="cissp-pct-inside" id="cisspPctInside">30.6%</span>
+                                </div>
+                                <span class="cissp-pct-outside" id="cisspPctOutside"></span>
+                            </div>
+
+                            <div class="cissp-timeline-meta">
+                                <span id="cisspRemainingText">~41.7 mos remaining</span>
+                                <span id="cisspProjectedDate">Est. Full CISSP: May 2030</span>
+                            </div>
+                        </article>
+
+                        <!-- Card 2: Domain Breadth -->
+                        <article class="project-card">
+                            <div class="cissp-card-meta">
+                                <span>[03] DOMAIN BREADTH</span>
+                                <span class="tag">REQUIREMENT_MET</span>
+                            </div>
+
+                            <div class="cissp-metric-value">
+                                <span class="accent">6</span> / 8 <span class="unit">DOMAINS</span>
+                            </div>
+                            <div class="cissp-metric-sub">
+                                Paid coverage across D1, D2, D3, D4, D5 &amp; D7 (ISC2 Min: 2)
+                            </div>
+
+                            <div class="cissp-progress-track">
+                                <div class="cissp-progress-fill" style="width: 100%;">
+                                    <span class="cissp-pct-inside">100%</span>
+                                </div>
+                            </div>
+
+                            <div class="cissp-timeline-meta">
+                                <span>Minimum: 2 Domains</span>
+                                <span>Surplus: +4 Domains</span>
+                            </div>
+                        </article>
+
+                        <!-- Card 3: ISC2 Endorsement Status -->
+                        <article class="project-card">
+                            <div class="cissp-card-meta">
+                                <span>[04] CERTIFICATION PATHWAY</span>
+                                <span class="tag">ISC2_READY</span>
+                            </div>
+                            <h3 style="margin-bottom: 0.75rem; font-size: 1.25rem;">Associate of ISC2 Eligible</h3>
+                            <ul class="skills-list">
+                                <li>Exam Eligible Now</li>
+                                <li>Tenure Accruing Daily</li>
+                                <li>6-Yr Window Post-Pass</li>
+                            </ul>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1560,6 +1877,11 @@
         <p style="margin-top: 1.5rem;">&copy; <span id="year">2026</span> Saeed Ahmed. Secured & Published.</p>
     </footer>
 
+    <!-- Existing Repository Scripts -->
+    <script src="embed.js"></script>
+    <script src="rss-feed.js"></script>
+
+    <!-- Core UI & Live CISSP Readiness Script -->
     <script>
         // Automatic Year
         document.getElementById('year').textContent = new Date().getFullYear();
@@ -1580,6 +1902,241 @@
                 toggleBtn.textContent = 'CRT: OFF';
                 toggleBtn.style.color = '#777';
             }
+        });
+
+        // CISSP Readiness Profile Module
+        document.addEventListener('DOMContentLoaded', function () {
+            const radarSvg = document.getElementById('cisspRadar');
+            if (!radarSvg) return;
+
+            const STANDARD_REQUIRED_MONTHS = 60.0; // 5.00 years ISC2 baseline
+            const BSC_WAIVER_MONTHS = 12.0;        // 1.00 year First-Class BSc (Hons) waiver
+            const MS_PER_DAY = 1000 * 60 * 60 * 24;
+            const AVG_DAYS_PER_MONTH = 365.2425 / 12;
+
+            // Mortgage Lane IT Cybersecurity Officer start date (20 May 2026)
+            const CAREER_START = new Date('2026-05-20T09:00:00Z');
+
+            // Optional documented FTE credit from USW Cyber Clinic (2022 - 2025)
+            const USW_CLINIC_FTE_MONTHS = 7.5;
+            let includeClinicCredit = false;
+
+            const accruedYearsEl = document.getElementById('cisspAccruedYears');
+            const tenureBarEl = document.getElementById('cisspTenureBar');
+            const pctInsideEl = document.getElementById('cisspPctInside');
+            const pctOutsideEl = document.getElementById('cisspPctOutside');
+            const remainingTextEl = document.getElementById('cisspRemainingText');
+            const projectedDateEl = document.getElementById('cisspProjectedDate');
+            const creditToggleBtn = document.getElementById('cisspCreditToggle');
+
+            function updateExperienceTimeline() {
+                const now = new Date();
+                const elapsedDays = Math.max(0, (now - CAREER_START) / MS_PER_DAY);
+                const paidMonths = elapsedDays / AVG_DAYS_PER_MONTH;
+
+                const priorMonths = includeClinicCredit ? USW_CLINIC_FTE_MONTHS : 0;
+                const totalCreditedMonths = Math.min(
+                    STANDARD_REQUIRED_MONTHS,
+                    BSC_WAIVER_MONTHS + paidMonths + priorMonths
+                );
+
+                const totalYears = totalCreditedMonths / 12;
+                const pct = Math.min(100, (totalCreditedMonths / STANDARD_REQUIRED_MONTHS) * 100);
+                const remainingMonths = Math.max(0, STANDARD_REQUIRED_MONTHS - totalCreditedMonths);
+
+                const remainingDays = remainingMonths * AVG_DAYS_PER_MONTH;
+                const targetDate = new Date(now.getTime() + remainingDays * MS_PER_DAY);
+                const targetFormatted = targetDate.toLocaleDateString('en-GB', {
+                    month: 'short',
+                    year: 'numeric'
+                });
+
+                accruedYearsEl.textContent = totalYears.toFixed(2);
+                tenureBarEl.style.width = `${pct.toFixed(1)}%`;
+
+                if (pct >= 18) {
+                    pctInsideEl.textContent = `${pct.toFixed(1)}%`;
+                    pctOutsideEl.textContent = '';
+                } else {
+                    pctInsideEl.textContent = '';
+                    pctOutsideEl.textContent = `${pct.toFixed(1)}%`;
+                }
+
+                remainingTextEl.textContent =
+                    remainingMonths > 0
+                        ? `~${remainingMonths.toFixed(1)} mos remaining`
+                        : '60.0 mos complete';
+
+                projectedDateEl.textContent =
+                    remainingMonths > 0 ? `Est. Full CISSP: ${targetFormatted}` : 'Endorsement Ready';
+            }
+
+            if (creditToggleBtn) {
+                creditToggleBtn.addEventListener('click', function () {
+                    includeClinicCredit = !includeClinicCredit;
+                    this.textContent = includeClinicCredit ? '+USW Clinic: ON (+7.5m)' : '+USW Clinic: OFF';
+                    updateExperienceTimeline();
+                });
+            }
+
+            updateExperienceTimeline();
+
+            const domains = [
+                {
+                    code: 'D1',
+                    name: 'Security & Risk Management',
+                    score: 85,
+                    detail: 'Mapped internal policies, incident procedures, and controls to Cyber Essentials and ISO/IEC 27001 at Mortgage Lane, plus NIST CSF risk assessments and public security advisory.'
+                },
+                {
+                    code: 'D2',
+                    name: 'Asset Security',
+                    score: 80,
+                    detail: 'Data security & DLP enforcement across Microsoft 365, UK GDPR regulatory scoping, and hardware/endpoint lifecycle governance.'
+                },
+                {
+                    code: 'D3',
+                    name: 'Security Architecture & Eng',
+                    score: 70,
+                    detail: 'Zero Trust segmentation, network hardening, secure-by-design system architecture, and cryptographic/blockchain forensics research at MRes level.'
+                },
+                {
+                    code: 'D4',
+                    name: 'Communication & Network Sec',
+                    score: 70,
+                    detail: 'Audited network topology and deployed VLAN segmentation via Omada systems to isolate critical nodes; hardened routers, managed switches, and Wi-Fi infrastructure.'
+                },
+                {
+                    code: 'D5',
+                    name: 'Identity & Access Management',
+                    score: 80,
+                    detail: 'Designed and implemented least-privilege user access controls, Entra ID Conditional Access, MFA rollouts, and authentication frameworks.'
+                },
+                {
+                    code: 'D6',
+                    name: 'Security Assessment & Testing',
+                    score: 55,
+                    detail: 'Network topology and wireless security audits, vulnerability scanning, penetration testing lab practicals, and Snort IDS/IPS signature testing.'
+                },
+                {
+                    code: 'D7',
+                    name: 'Security Operations',
+                    score: 75,
+                    detail: 'Centralized endpoint patch management schedules for zero-day resilience, SIEM & event monitoring, incident response investigations, and desktop support.'
+                },
+                {
+                    code: 'D8',
+                    name: 'Software Development Security',
+                    score: 20,
+                    detail: 'Python scripting and web application security modules; primary target domain for formal SDLC and DevSecOps exam preparation.'
+                }
+            ];
+
+            const cx = 150;
+            const cy = 150;
+            const maxRadius = 112;
+            const levels = [25, 50, 75, 100];
+            const totalAxes = domains.length;
+
+            function polarToCartesian(angleDeg, radius) {
+                const rad = ((angleDeg - 90) * Math.PI) / 180;
+                return {
+                    x: cx + radius * Math.cos(rad),
+                    y: cy + radius * Math.sin(rad)
+                };
+            }
+
+            levels.forEach((lvl) => {
+                const r = (lvl / 100) * maxRadius;
+                const pts = domains
+                    .map((_, i) => {
+                        const p = polarToCartesian((360 / totalAxes) * i, r);
+                        return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+                    })
+                    .join(' ');
+                const poly = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+                poly.setAttribute('points', pts);
+                poly.setAttribute('class', 'cissp-radar-web');
+                radarSvg.appendChild(poly);
+            });
+
+            domains.forEach((_, i) => {
+                const p = polarToCartesian((360 / totalAxes) * i, maxRadius);
+                const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+                line.setAttribute('x1', cx);
+                line.setAttribute('y1', cy);
+                line.setAttribute('x2', p.x.toFixed(1));
+                line.setAttribute('y2', p.y.toFixed(1));
+                line.setAttribute('class', 'cissp-radar-axis');
+                radarSvg.appendChild(line);
+            });
+
+            const dataPoints = domains
+                .map((d, i) => {
+                    const r = (d.score / 100) * maxRadius;
+                    const p = polarToCartesian((360 / totalAxes) * i, r);
+                    return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
+                })
+                .join(' ');
+
+            const dataPoly = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+            dataPoly.setAttribute('points', dataPoints);
+            dataPoly.setAttribute('class', 'cissp-radar-polygon');
+            radarSvg.appendChild(dataPoly);
+
+            const inspectorTitle = document.getElementById('cisspInspectorTitle');
+            const inspectorDesc = document.getElementById('cisspInspectorDesc');
+
+            domains.forEach((d, i) => {
+                const angle = (360 / totalAxes) * i;
+                const r = (d.score / 100) * maxRadius;
+                const pt = polarToCartesian(angle, r);
+                const labelPt = polarToCartesian(angle, maxRadius + 24);
+
+                const circle = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+                circle.setAttribute('cx', pt.x.toFixed(1));
+                circle.setAttribute('cy', pt.y.toFixed(1));
+                circle.setAttribute('r', '4.2');
+                circle.setAttribute('class', 'cissp-radar-node');
+                if (i === 0) circle.classList.add('active');
+
+                const selectDomain = () => {
+                    radarSvg.querySelectorAll('.cissp-radar-node').forEach((n) => n.classList.remove('active'));
+                    circle.classList.add('active');
+                    if (inspectorTitle) inspectorTitle.textContent = `[${d.code}] ${d.name} — ${d.score}%`;
+                    if (inspectorDesc) inspectorDesc.textContent = d.detail;
+                };
+
+                circle.addEventListener('mouseenter', selectDomain);
+                circle.addEventListener('click', selectDomain);
+                radarSvg.appendChild(circle);
+
+                let anchor = 'middle';
+                if (angle > 15 && angle < 165) anchor = 'start';
+                if (angle > 195 && angle < 345) anchor = 'end';
+
+                const textGroup = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+                textGroup.setAttribute('x', labelPt.x.toFixed(1));
+                textGroup.setAttribute('y', labelPt.y.toFixed(1));
+                textGroup.setAttribute('text-anchor', anchor);
+                textGroup.addEventListener('click', selectDomain);
+
+                const tspanTitle = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+                tspanTitle.setAttribute('x', labelPt.x.toFixed(1));
+                tspanTitle.setAttribute('dy', '-0.2em');
+                tspanTitle.setAttribute('class', 'cissp-domain-title');
+                tspanTitle.textContent = `${d.code} ${d.name}`;
+
+                const tspanScore = document.createElementNS('http://www.w3.org/2000/svg', 'tspan');
+                tspanScore.setAttribute('x', labelPt.x.toFixed(1));
+                tspanScore.setAttribute('dy', '1.25em');
+                tspanScore.setAttribute('class', 'cissp-domain-score');
+                tspanScore.textContent = `${d.score}%`;
+
+                textGroup.appendChild(tspanTitle);
+                textGroup.appendChild(tspanScore);
+                radarSvg.appendChild(textGroup);
+            });
         });
     </script>
 </body>
