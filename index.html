@@ -6,8 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Saeed Ahmed</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta name="description"
-        content="Saeed Ahmed: First Class Honours cybersecurity graduate and MRes researcher in crypto-fraud prevention, with hands-on experience in Microsoft 365 security, network segmentation and incident response.">
+        content="Saeed Ahmed: First Class Honours cybersecurity graduate, Cybersecurity Officer at an FCA-regulated firm, and MSc by Research candidate building Crypto-SAM, a crypto-fraud prevention framework mapped to the FCA Handbook, KYC and MITRE ATT&amp;CK.">
     <meta name="keywords"
         content="Cybersecurity, Portfolio, Research, Saeed Ahmed, Threat Management, Incident Response, Social Engineering, SecOps, CISSP">
     <meta name="author" content="Saeed Ahmed">
@@ -151,12 +154,63 @@
             color: var(--primary-accent);
         }
 
+        header { gap: 1.25rem; }
+        main section[id] { scroll-margin-top: 4.75rem; }
+
+        .header-brand { flex-shrink: 0; }
+
+        /* Single-row ribbon: scrolls sideways instead of wrapping onto extra rows */
         .nav-links {
             display: flex;
             gap: 0.5rem;
             align-items: center;
-            flex-wrap: wrap;
+            flex-wrap: nowrap;
+            min-width: 0;
+            overflow-x: auto;
+            overscroll-behavior-x: contain;
+            scrollbar-width: none;
+            -webkit-overflow-scrolling: touch;
+            -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 22px), transparent 100%);
+                    mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 22px), transparent 100%);
+            padding: 2px 18px 2px 10px;
         }
+        .nav-links::-webkit-scrollbar { display: none; }
+
+        header .nav-toggle {
+            display: none;
+            align-items: center;
+            gap: 0.5rem;
+            min-height: 40px;
+            padding: 0 0.8rem;
+            font-family: var(--font-family-mono);
+            cursor: pointer;
+        }
+        .nav-toggle-icon,
+        .nav-toggle-icon::before,
+        .nav-toggle-icon::after {
+            display: block;
+            width: 16px;
+            height: 2px;
+            background: currentColor;
+            border-radius: 1px;
+            transition: transform 0.2s ease, background 0.2s ease;
+            position: relative;
+        }
+        .nav-toggle-icon::before,
+        .nav-toggle-icon::after { content: ""; position: absolute; left: 0; }
+        .nav-toggle-icon::before { top: -5px; }
+        .nav-toggle-icon::after { top: 5px; }
+        header.nav-open .nav-toggle { border-color: var(--primary-accent); color: var(--primary-accent); }
+        header.nav-open .nav-toggle-icon { background: transparent; }
+        header.nav-open .nav-toggle-icon::before { transform: translateY(5px) rotate(45deg); }
+        header.nav-open .nav-toggle-icon::after { transform: translateY(-5px) rotate(-45deg); }
+        .nav-links .btn { flex-shrink: 0; white-space: nowrap; }
+        @media (min-width: 1280px) and (max-width: 1400px) {
+            header { padding-left: 1.5rem; padding-right: 1.5rem; }
+            .nav-links { gap: 0.3rem; }
+            .nav-links .btn { padding-left: 0.6rem; padding-right: 0.6rem; }
+        }
+        .nav-links .btn.is-active { border-color: var(--primary-accent); color: var(--primary-accent); }
 
         main {
             padding-top: 5.5rem;
@@ -453,12 +507,21 @@
             margin-bottom: 1rem;
         }
 
+        /* Every organisation logo sits in an identical tile */
         .card-meta img {
-            border-radius: 4px;
+            box-sizing: border-box;
+            width: 150px;
+            height: 60px;
+            flex: 0 0 150px;
+            padding: 8px 12px;
             object-fit: contain;
+            object-position: center;
             background: #fff;
-            padding: 4px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
         }
+        /* The official Mortgage Lane wordmark is white and mint, so its tile is dark */
+        .card-meta img.logo-ml { background: #0d0d0d; padding: 8px 10px; }
 
         .card-org {
             font-family: var(--font-family-mono);
@@ -997,15 +1060,49 @@
             font-size: 0.78rem;
         }
 
-        @media (max-width: 860px) {
+        @media (max-width: 1279px) {
             header {
-                flex-direction: column;
-                gap: 0.8rem;
-                padding: 1rem;
+                flex-wrap: wrap;
+                gap: 0;
+                padding: 0.55rem 0.9rem;
             }
             main {
-                padding-top: 8rem;
+                padding-top: 4.25rem;
             }
+            main section[id] { scroll-margin-top: 4rem; }
+
+            /* Compact bar + menu button; links open as a tappable grid */
+            header .nav-toggle { display: inline-flex; }
+            .nav-links .btn.btn-primary { grid-column: 1 / -1; justify-content: center; }
+            .nav-links {
+                display: none;
+                flex-basis: 100%;
+                width: 100%;
+                overflow: visible;
+                -webkit-mask-image: none;
+                        mask-image: none;
+                padding: 0.75rem 0 0.25rem;
+                margin-top: 0.55rem;
+                border-top: 1px solid var(--border-color);
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 0.5rem;
+                max-height: calc(100vh - 4rem);
+                overflow-y: auto;
+            }
+            header.nav-open .nav-links { display: grid; }
+            .nav-links .btn {
+                justify-content: flex-start;
+                text-align: left;
+                min-height: 44px;
+                display: flex;
+                align-items: center;
+                font-size: 0.9rem;
+                padding: 0 0.85rem;
+            }
+            .nav-links .btn.btn-primary { grid-column: 1 / -1; justify-content: center; }
+        }
+
+        @media (max-width: 860px) {
             .section-content {
                 padding: 1.8rem 1.2rem;
             }
@@ -1020,7 +1117,9 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Saeed Ahmed",
-      "jobTitle": "Cybersecurity Specialist & Researcher",
+      "jobTitle": "Cybersecurity Officer",
+      "worksFor": { "@type": "Organization", "name": "Mortgage Lane", "url": "https://mortgagelane.com" },
+      "memberOf": { "@type": "Organization", "name": "BCS, The Chartered Institute for IT" },
       "alumniOf": "University of South Wales",
       "sameAs": [
         "https://www.linkedin.com/in/saeedahmed40",
@@ -1043,7 +1142,10 @@
             <span class="terminal-dot-status" title="SOC System Online"></span>
             <span class="site-name">Saeed<span class="accent">:~$</span></span>
         </div>
-        <nav class="nav-links" aria-label="Main Terminal Navigation">
+        <button type="button" class="nav-toggle btn btn-sm" id="navToggle" aria-controls="mainNav" aria-expanded="false">
+            <span class="nav-toggle-icon" aria-hidden="true"></span><span class="nav-toggle-label">menu</span>
+        </button>
+        <nav class="nav-links" id="mainNav" aria-label="Main Terminal Navigation">
             <a href="#home" class="btn btn-sm">_home</a>
             <a href="#about" class="btn btn-sm">_about</a>
             <a href="#skills" class="btn btn-sm">_skills</a>
@@ -1055,6 +1157,7 @@
             <a href="#lecture" class="btn btn-sm">_lecture</a>
             <a href="#courses" class="btn btn-sm">_courses</a>
             <a href="#hobbies" class="btn btn-sm">_hobbies</a>
+            <a href="https://saeedahmed40.com/Threat-Feed/" class="btn btn-sm">_threat-feed</a>
             <a href="#contact" class="btn btn-sm btn-primary">_contact</a>
         </nav>
     </header>
@@ -1121,19 +1224,20 @@
             </div>
             <div class="section-content">
                 <h2>About Me</h2>
-                <p>First Class Cybersecurity graduate (University of South Wales), now researching crypto-fraud prevention
-                    at MRes level. I combine four years of IT support experience with hands-on security work in
-                    Microsoft 365, network segmentation and ISO/IEC 27001 alignment, and I present research on the human
-                    side of security at international conferences.</p>
+                <p>First Class Cybersecurity graduate (University of South Wales) and Cybersecurity Officer at Mortgage Lane,
+                    an FCA-regulated mortgage intermediary, where I run day-to-day security across identity, email, endpoints,
+                    data protection and supplier risk. My MSc by Research thesis develops <strong>Crypto-SAM</strong>, a
+                    crypto-fraud prevention framework mapped to the FCA Handbook, KYC obligations and MITRE ATT&amp;CK.
+                    I also lecture at USW and present research on the human side of security at international conferences.</p>
 
                 <h3 class="subsection-title">Professional Memberships</h3>
-                <p>I am a member of the British Computer Society (BCS), adhering strictly to its professional code of conduct.</p>
+                <p>I am a Professional Member of BCS, The Chartered Institute for IT (MBCS), and adhere strictly to its Code of Conduct.</p>
                 <div class="badge-container">
                     <a href="https://www.bcs.org/membership-and-registrations/become-a-member/bcs-code-of-conduct"
                         target="_blank" rel="noopener noreferrer">
                         <img class="badge badge--round"
                             src="https://bcs.digitalmembership.co.uk/resources/img/pin-rittech-member.jpg"
-                            alt="BCS Student Member badge" width="135" height="135" loading="lazy">
+                            alt="BCS Professional Member (MBCS) badge" width="135" height="135" loading="lazy">
                     </a>
                 </div>
             </div>
@@ -1222,23 +1326,23 @@
                 <h2>Education</h2>
 
                 <article class="project-card">
-                    <h3>Masters by Research in Cybersecurity</h3>
+                    <h3>MSc by Research in Cybersecurity</h3>
                     <div class="card-meta">
-                        <img src="https://ctmmind.org.uk/wp-content/uploads/2019/07/USW-logo.jpg"
-                            alt="University of South Wales logo" height="46" loading="lazy">
+                        <img width="150" height="60" class="logo-usw" src="assets/logos/usw.svg"
+                            alt="University of South Wales logo" loading="lazy">
                         <p class="card-org">University of South Wales</p>
                         <span class="card-status">IN_PROGRESS</span>
                         <span class="dates">[2025 - Present]</span>
                     </div>
-                    <p class="muted"><strong>Award Date:</strong> TBD</p>
-                    <p>Year-long independent research project developing a comprehensive crypto-fraud prevention framework, involving self-directed empirical investigation, data synthesis and behavioural analysis.</p>
+                    <p class="muted"><strong>Thesis:</strong> <em>A Ray of Hope for the Desperate</em> &middot; <strong>Award Date:</strong> Pending viva</p>
+                    <p>Independent research developing Crypto-SAM, a crypto-fraud prevention framework for the UK finance sector, mapped to the FCA Handbook, KYC requirements and MITRE ATT&amp;CK so regulated firms can put it into practice.</p>
                 </article>
 
                 <article class="project-card">
                     <h3>BSc (Hons) Applied Cyber Security</h3>
                     <div class="card-meta">
-                        <img src="https://ctmmind.org.uk/wp-content/uploads/2019/07/USW-logo.jpg"
-                            alt="University of South Wales logo" height="46" loading="lazy">
+                        <img width="150" height="60" class="logo-usw" src="assets/logos/usw.svg"
+                            alt="University of South Wales logo" loading="lazy">
                         <p class="card-org">University of South Wales</p>
                         <span class="card-status">COMPLETED</span>
                         <span class="dates">[2022 - 2025]</span>
@@ -1285,8 +1389,8 @@
                 <article class="project-card">
                     <h3>BTEC Level 3 Extended Diploma in Computing</h3>
                     <div class="card-meta">
-                        <img src="https://yt3.googleusercontent.com/g2Sd-JQA8fsoA8zNk1PdRv3OmTYXgr9F8HQjK9N1G29vFZLTE-Mkyz4IuzkjR2am16pu0BOQ=s900-c-k-c0x00ffffff-no-rj"
-                            alt="Coleg Gwent logo" height="46" loading="lazy">
+                        <img width="150" height="60" src="https://yt3.googleusercontent.com/g2Sd-JQA8fsoA8zNk1PdRv3OmTYXgr9F8HQjK9N1G29vFZLTE-Mkyz4IuzkjR2am16pu0BOQ=s900-c-k-c0x00ffffff-no-rj"
+                            alt="Coleg Gwent logo" loading="lazy">
                         <p class="card-org">Coleg Gwent</p>
                         <span class="card-status">COMPLETED</span>
                         <span class="dates">[2020 - 2022]</span>
@@ -1433,7 +1537,7 @@
                                 <span class="accent" id="cisspAccruedYears">1.53</span> / 5.00 <span class="unit">YEARS</span>
                             </div>
                             <div class="cissp-metric-sub">
-                                1.00 Yr BSc Waiver + Live Mortgage Lane Tenure (60.0 Mos)
+                                1.00 Yr BSc Waiver + Live Mortgage Lane Tenure (<span id="cisspTenureMonths">7.0</span> Mos)
                             </div>
 
                             <div class="cissp-progress-track">
@@ -1509,9 +1613,9 @@
                 <h2>Professional Experience</h2>
 
                 <article class="project-card">
-                    <h3>IT Cybersecurity Officer</h3>
+                    <h3>Cybersecurity Officer, IT &amp; Cyber Security</h3>
                     <div class="card-meta">
-                        <img src="https://mortgageadviser.directory/wp-content/uploads/2024/06/mortgage-lane.jpg" alt="Mortgage Lane logo" height="46" loading="lazy">
+                        <img width="150" height="60" class="logo-ml" src="assets/logos/mortgage-lane.svg" alt="Mortgage Lane logo" loading="lazy">
                         <p class="card-org">Mortgage Lane</p>
                         <span class="card-status">ACTIVE_ENGAGEMENT</span>
                         <span class="dates">[May 2026 - Present]</span>
@@ -1522,13 +1626,19 @@
                         <li>Established centralized endpoint patch management schedules to sustain zero-day resilience.</li>
                         <li>Hardened corporate routers, managed switches, and Wi-Fi access infrastructure against lateral movement.</li>
                         <li>Mapped internal policies, incident procedures, and controls to Cyber Essentials and ISO/IEC 27001 standards.</li>
+                        <li>Rolled out phishing-resistant passwordless authentication and risk-based Conditional Access across the Microsoft 365 tenant.</li>
+                        <li>Led the migration of email security to native Microsoft 365 protection, with message encryption and sensitivity-label data classification.</li>
+                        <li>Secured BYOD mobile access with app protection policies aligned to FCA expectations for handling client data.</li>
+                        <li>Run phishing simulations and security awareness training for staff and self-employed advisers.</li>
+                        <li>Maintain the firm's risk register, including supplier contract reviews and managed-service-provider oversight.</li>
+                        <li>Build in-house tooling for device and vulnerability monitoring, and publish cyber security guidance articles on the company website.</li>
                     </ul>
                 </article>
 
                 <article class="project-card">
                     <h3>Hourly Paid Lecturer</h3>
                     <div class="card-meta">
-                        <img src="https://ctmmind.org.uk/wp-content/uploads/2019/07/USW-logo.jpg" alt="University of South Wales logo" height="46" loading="lazy">
+                        <img width="150" height="60" class="logo-usw" src="assets/logos/usw.svg" alt="University of South Wales logo" loading="lazy">
                         <p class="card-org">University of South Wales</p>
                         <span class="card-status">ACTIVE_FACULTY</span>
                         <span class="dates">[February 2026 - Present]</span>
@@ -1543,7 +1653,7 @@
                 <article class="project-card">
                     <h3>Customer Assistant</h3>
                     <div class="card-meta">
-                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/B%26Q_company_logo.svg" alt="B&amp;Q logo" height="36" loading="lazy">
+                        <img width="150" height="60" src="https://commons.wikimedia.org/wiki/Special:FilePath/B%26Q_company_logo.svg" alt="B&amp;Q logo" loading="lazy">
                         <p class="card-org">B&amp;Q</p>
                         <span class="dates">[July 2021 - May 2026]</span>
                     </div>
@@ -1555,7 +1665,7 @@
                 <article class="project-card">
                     <h3>IT Support Technician (Volunteer)</h3>
                     <div class="card-meta">
-                        <img src="https://www.clwbffoto.com/wp-content/uploads/go-x/u/904810ba-c463-4b81-a32e-a1eef90edc73/image-455x455.jpg" alt="Clwb Ffoto logo" height="46" loading="lazy">
+                        <img width="150" height="60" src="https://www.clwbffoto.com/wp-content/uploads/go-x/u/904810ba-c463-4b81-a32e-a1eef90edc73/image-455x455.jpg" alt="Clwb Ffoto logo" loading="lazy">
                         <p class="card-org">Clwb Ffoto &amp; Ffoto Newport</p>
                         <span class="dates">[2022 - Present]</span>
                     </div>
@@ -1567,7 +1677,7 @@
                 <article class="project-card">
                     <h3>Cyber Clinic & Open-Day Volunteer</h3>
                     <div class="card-meta">
-                        <img src="https://ctmmind.org.uk/wp-content/uploads/2019/07/USW-logo.jpg" alt="University of South Wales logo" height="46" loading="lazy">
+                        <img width="150" height="60" class="logo-usw" src="assets/logos/usw.svg" alt="University of South Wales logo" loading="lazy">
                         <p class="card-org">University of South Wales</p>
                         <span class="dates">[2022 - 2025]</span>
                     </div>
@@ -1607,9 +1717,17 @@
                 </article>
 
                 <article class="project-card">
-                    <h3>Ray of Hope for the Desperate</h3>
-                    <p><span class="card-status">RESEARCH_IN_PROGRESS</span></p>
-                    <p>Builds directly on <em>Feast on the Desperate</em>, examining parasocial trust dynamics in scam victimisation and constructing end-user mitigations to break high-pressure fraudulent conversion funnels.</p>
+                    <h3>A Ray of Hope for the Desperate (MSc by Research Thesis)</h3>
+                    <p><span class="card-status">VIVA_PENDING</span></p>
+                    <p>Builds directly on <em>Feast on the Desperate</em> and introduces <strong>Crypto-SAM</strong>, a crypto-fraud prevention framework mapped to the FCA Handbook, KYC obligations and MITRE ATT&amp;CK so that FCA-regulated firms across the finance sector can adopt it.</p>
+                    <p class="muted">Brings together <em>Feast on the Desperate</em>, <em>Under the Hood of the Blockchain</em> and <em>Operationalising Cyber Resilience in UK Mortgage Intermediation</em>.</p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Under the Hood of the Blockchain: Forensic Analysis, Obfuscation Vectors, and Evolving Global Regulatory Frameworks</h3>
+                    <p class="muted">Preprint, Research Square: <time datetime="2026-11-25">25/11/2026</time> &middot; Ahmed, Rawindaran &amp; Ward</p>
+                    <p>Tests whether blockchain address-clustering still traces funds once criminals use peel chains, cross-chain swaps and zero-knowledge mixers, and argues that regulation of fiat off-ramps is increasingly closing those evasion routes.</p>
+                    <a href="https://doi.org/10.21203/rs.3.rs-11549885/v1" class="btn" target="_blank" rel="noopener noreferrer">Read Preprint (DOI)</a>
                 </article>
 
                 <article class="project-card">
@@ -1677,8 +1795,8 @@
                         <summary class="btn btn-sm">cat academic_references.bib</summary>
                         <table>
                             <tbody>
-                                <tr><td>Acharya, B. et al. (2024) 'Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-Based Technical Support Scams'. Available at: <a href="https://arxiv.org/abs/2401.09824" target="_blank">https://arxiv.org/abs/2401.09824</a>.</td></tr>
-                                <tr><td>Action Fraud (n.d.) Advance Fee Fraud | Action Fraud. Available at: <a href="https://www.actionfraud.police.uk/a-z-of-fraud/advance-fee-fraud" target="_blank">https://www.actionfraud.police.uk/a-z-of-fraud/advance-fee-fraud</a>.</td></tr>
+                                <tr><td>Acharya, B. et al. (2024) 'Conning the Crypto Conman: End-to-End Analysis of Cryptocurrency-Based Technical Support Scams'. Available at: <a href="https://arxiv.org/abs/2401.09824" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2401.09824</a>.</td></tr>
+                                <tr><td>Action Fraud (n.d.) Advance Fee Fraud | Action Fraud. Available at: <a href="https://www.actionfraud.police.uk/a-z-of-fraud/advance-fee-fraud" target="_blank" rel="noopener noreferrer">https://www.actionfraud.police.uk/a-z-of-fraud/advance-fee-fraud</a>.</td></tr>
                                 <tr><td>Akbari, M. et al. (2021) 'Fear of Missing out (FoMO) and Internet Use: A Comprehensive Systematic Review and Meta-Analysis', Journal of Behavioral Addictions, 10, 879–900.</td></tr>
                                 <tr><td>Allyn, B. (2023) 'He Lost $340,000 to a Crypto Scam. Such Cases Are on the Rise', NPR, 25 June.</td></tr>
                                 <tr><td>Antonopoulos, A.M. (2017) Mastering Bitcoin: Unlocking digital cryptocurrencies. 2nd edn. Sebastopol: O'Reilly Media.</td></tr>
@@ -1689,7 +1807,7 @@
                                 <tr><td>Chainalysis (2025) Crypto Crime Trends: Illicit Activity Down as Scamming and Stolen Funds Fall.</td></tr>
                                 <tr><td>Cruz, B. (2024) The Pig Butchering Scam Explained | Security.Org.</td></tr>
                                 <tr><td>Dove, M. (2020) The Psychology of Fraud, Persuasion and Scam Techniques: Understanding What Makes Us Vulnerable. Routledge.</td></tr>
-                                <tr><td>Nakamoto, S. (2008) Bitcoin: A peer-to-peer electronic cash system. Available at: <a href="https://bitcoin.org/bitcoin.pdf" target="_blank">https://bitcoin.org/bitcoin.pdf</a>.</td></tr>
+                                <tr><td>Nakamoto, S. (2008) Bitcoin: A peer-to-peer electronic cash system. Available at: <a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener noreferrer">https://bitcoin.org/bitcoin.pdf</a>.</td></tr>
                                 <tr><td>Salahdine, F. & Kaabouch, N. (2019) 'Social Engineering Attacks: A Survey', Future Internet, 11, 89.</td></tr>
                                 <tr><td>Trozze, A. et al. (2022) 'Cryptocurrencies and Future Financial Crime', Crime Science, 11.</td></tr>
                             </tbody>
@@ -1812,7 +1930,7 @@
                     </div>
 
                     <div style="text-align: center;">
-                        <a class="btn" rel="nofollow" href="https://www.goodreads.com/user/show/179615667-saeed-ahmed" target="_blank">
+                        <a class="btn" rel="nofollow noopener noreferrer" href="https://www.goodreads.com/user/show/179615667-saeed-ahmed" target="_blank">
                             goodreads://saeed-ahmed
                         </a>
                     </div>
@@ -1877,10 +1995,6 @@
         <p style="margin-top: 1.5rem;">&copy; <span id="year">2026</span> Saeed Ahmed. Secured & Published.</p>
     </footer>
 
-    <!-- Existing Repository Scripts -->
-    <script src="embed.js"></script>
-    <script src="rss-feed.js"></script>
-
     <!-- Core UI & Live CISSP Readiness Script -->
     <script>
         // Automatic Year
@@ -1904,6 +2018,51 @@
             }
         });
 
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function () {
+            const header = document.querySelector('header');
+            const toggle = document.getElementById('navToggle');
+            const nav = document.getElementById('mainNav');
+            if (!header || !toggle || !nav) return;
+            const label = toggle.querySelector('.nav-toggle-label');
+            function setOpen(open) {
+                header.classList.toggle('nav-open', open);
+                toggle.setAttribute('aria-expanded', String(open));
+                if (label) label.textContent = open ? 'close' : 'menu';
+            }
+            toggle.addEventListener('click', () => setOpen(!header.classList.contains('nav-open')));
+            nav.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && header.classList.contains('nav-open')) { setOpen(false); toggle.focus(); }
+            });
+            document.addEventListener('click', e => {
+                if (header.classList.contains('nav-open') && !header.contains(e.target)) setOpen(false);
+            });
+            window.matchMedia('(min-width: 1280px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+        });
+
+        // Ribbon: highlight the section in view and keep its tab visible
+        document.addEventListener('DOMContentLoaded', function () {
+            const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+            const byId = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+            const sections = Array.from(byId.keys()).map(id => document.getElementById(id)).filter(Boolean);
+            if (!('IntersectionObserver' in window) || !sections.length) return;
+            const obs = new IntersectionObserver(entries => {
+                entries.forEach(e => {
+                    if (!e.isIntersecting) return;
+                    links.forEach(a => a.classList.remove('is-active'));
+                    const a = byId.get(e.target.id);
+                    if (!a) return;
+                    a.classList.add('is-active');
+                    const nav = a.parentElement;
+                    if (nav.scrollWidth <= nav.clientWidth) return;
+                    const left = a.offsetLeft - nav.clientWidth / 2 + a.clientWidth / 2;
+                    nav.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+                });
+            }, { rootMargin: '-40% 0px -55% 0px' });
+            sections.forEach(sec => obs.observe(sec));
+        });
+
         // CISSP Readiness Profile Module
         document.addEventListener('DOMContentLoaded', function () {
             const radarSvg = document.getElementById('cisspRadar');
@@ -1914,7 +2073,7 @@
             const MS_PER_DAY = 1000 * 60 * 60 * 24;
             const AVG_DAYS_PER_MONTH = 365.2425 / 12;
 
-            // Mortgage Lane IT Cybersecurity Officer start date (20 May 2026)
+            // Mortgage Lane Cybersecurity Officer start date (20 May 2026)
             const CAREER_START = new Date('2026-05-20T09:00:00Z');
 
             // Optional documented FTE credit from USW Cyber Clinic (2022 - 2025)
@@ -1952,6 +2111,8 @@
                 });
 
                 accruedYearsEl.textContent = totalYears.toFixed(2);
+                const tenureMonthsEl = document.getElementById('cisspTenureMonths');
+                if (tenureMonthsEl) tenureMonthsEl.textContent = paidMonths.toFixed(1);
                 tenureBarEl.style.width = `${pct.toFixed(1)}%`;
 
                 if (pct >= 18) {

@@ -1,23 +1,25 @@
 # Saeed Ahmed's Cybersecurity Portfolio
-This repository contains the source code for my personal portfolio website, showcasing my work and research in the field of cybersecurity. The live version of this portfolio can be viewed at saeedahmed40.com.
+This repository contains the source code for my personal portfolio website, showcasing my work and research in cybersecurity. The live version can be viewed at [saeedahmed40.com](https://saeedahmed40.com).
 
 # About Me
-I am a cybersecurity professional with a First Class Honours degree in Applied Cybersecurity. My work focuses on building digital systems that can withstand complex threats, and I have practical experience in threat management and incident response. I am particularly passionate about the human element of security, with a research focus on social engineering and the development of new frameworks to combat sophisticated fraud.
+I am a Cybersecurity Officer at Mortgage Lane, an FCA-regulated mortgage intermediary, and a First Class Honours graduate in Applied Cyber Security from the University of South Wales, where I also lecture. I am a Professional Member of BCS, The Chartered Institute for IT (MBCS).
+
+My MSc by Research thesis, *A Ray of Hope for the Desperate*, develops **Crypto-SAM**, a crypto-fraud prevention framework mapped to the FCA Handbook, KYC obligations and MITRE ATT&CK so that regulated firms can put it into practice.
 
 # Research and Case Studies
-My portfolio highlights my research and analysis in key areas of cybersecurity. Here are a couple of featured pieces of work:
+Featured work on the site includes:
 
-Feast on the Desperate: A New Framework for Cryptocurrency Scam Prevention
-This research paper addresses the growing threat of cryptocurrency scams by examining the social engineering and psychological tactics that exploit individuals. It proposes a new, comprehensive framework for scam prevention that integrates psychological and social factors with established technical prevention methods.
+**Feast on the Desperate: An Analysis of Social Engineering Attacks**
+Presented at the 8th International Conference on Emerging Technologies in Computing. Examines the psychological and social engineering tactics used in cryptocurrency scams and proposes an integrated prevention framework.
 
-Code Red for Healthcare: Why the NHS is Losing the War on Ransomware
-This white paper analyses the unique vulnerability of the UK's National Health Service (NHS) to ransomware attacks. It argues that the reliance on traditional operating systems creates an unmanageable attack surface and advocates for a strategic pivot to a modern, secure-by-design platform based on a 'Zero Trust' architecture.
+**Under the Hood of the Blockchain: Forensic Analysis, Obfuscation Vectors, and Evolving Global Regulatory Frameworks**
+Preprint on Research Square ([doi:10.21203/rs.3.rs-11549885/v1](https://doi.org/10.21203/rs.3.rs-11549885/v1)). Looks at whether blockchain address-clustering can still trace funds through peel chains, cross-chain swaps and mixers, and how off-ramp regulation is closing those routes.
+
+**Code Red for Healthcare: Why the NHS is Losing the War on Ransomware**
+A white paper on the NHS's exposure to ransomware, arguing for secure-by-design platforms and a Zero Trust architecture.
 
 # Technologies Used
-This website is built with fundamental web technologies:
-- HTML5
-- CSS3
-- JavaScript
+A single static page built with HTML5, CSS3 and vanilla JavaScript, hosted on GitHub Pages.
 
 # License
 
@@ -25,5 +27,4 @@ This website is built with fundamental web technologies:
 The source code for this website is licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the code for your own projects.
 
 ## Content
-The content of this website (including text, images(except for company logos), blog posts, and project descriptions) is **Copyright &copy; 2025 Saeed Ahmed**. All rights reserved.
-
+The content of this website (including text, images (except for company logos), blog posts, and project descriptions) is **Copyright &copy; 2025–2026 Saeed Ahmed**. All rights reserved.
