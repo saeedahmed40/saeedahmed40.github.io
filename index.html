@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Saeed Ahmed</title>
+    <title>Saeed Ahmed | Cybersecurity Officer &amp; Researcher</title>
+    <link rel="canonical" href="https://saeedahmed40.com/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -18,7 +19,8 @@
 
     <!-- Open Graph / Link Previews -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Saeed Ahmed">
+    <meta property="og:url" content="https://saeedahmed40.com/">
+    <meta property="og:title" content="Saeed Ahmed | Cybersecurity Officer &amp; Researcher">
     <meta property="og:description"
         content="Cybersecurity graduate and researcher focused on crypto-fraud prevention, threat management, and human factors in security.">
     <meta property="og:image"
@@ -205,10 +207,13 @@
         header.nav-open .nav-toggle-icon::before { transform: translateY(5px) rotate(45deg); }
         header.nav-open .nav-toggle-icon::after { transform: translateY(-5px) rotate(-45deg); }
         .nav-links .btn { flex-shrink: 0; white-space: nowrap; }
-        @media (min-width: 1280px) and (max-width: 1400px) {
+        @media (min-width: 1280px) and (max-width: 1500px) {
             header { padding-left: 1.5rem; padding-right: 1.5rem; }
             .nav-links { gap: 0.3rem; }
             .nav-links .btn { padding-left: 0.6rem; padding-right: 0.6rem; }
+        }
+        @media (min-width: 1280px) and (max-width: 1400px) {
+            .nav-links .btn { padding-left: 0.4rem; padding-right: 0.4rem; }
         }
         .nav-links .btn.is-active { border-color: var(--primary-accent); color: var(--primary-accent); }
 
@@ -281,8 +286,9 @@
 
         .profile-image-container {
             position: relative;
-            display: inline-block;
-            margin-bottom: 1.5rem;
+            display: block;
+            width: fit-content;
+            margin: 0 auto 1.5rem;
         }
 
         .profile-image {
@@ -444,6 +450,11 @@
             gap: 0.5rem;
         }
 
+        .section-header, .terminal-titlebar { gap: 0.75rem; }
+        .section-header .terminal-dots, .terminal-titlebar .terminal-dots { flex-shrink: 0; }
+        .section-cmd { min-width: 0; white-space: nowrap; }
+        .section-cmd span:last-child { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+
         .section-cmd .prompt-user {
             color: var(--primary-accent);
             font-weight: bold;
@@ -557,6 +568,37 @@
         }
 
         .muted {
+            color: #b5b5b5;
+        }
+
+        #mortgage-lane-articles { scroll-margin-top: 90px; }
+
+        .article-list {
+            list-style: none;
+            margin: 1rem 0 1.5rem;
+            padding: 0;
+        }
+
+        .article-list li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .article-list a {
+            color: var(--light-text);
+            text-decoration: underline;
+            text-decoration-color: var(--primary-accent);
+            text-underline-offset: 0.2em;
+        }
+
+        .article-list a:hover,
+        .article-list a:focus-visible { color: var(--primary-accent); }
+
+        .article-list time {
+            display: block;
+            margin-top: 0.25rem;
+            font-family: var(--font-family-mono);
+            font-size: 0.78rem;
             color: #b5b5b5;
         }
 
@@ -1638,7 +1680,7 @@
                         <li>Run phishing simulations and security awareness training for staff and self-employed advisers.</li>
                         <li>Maintain the risk register and review supplier contracts.</li>
                         <li>Plan how the firm would respond to a cyber incident and report it to the FCA.</li>
-                        <li>Build in-house security tooling, and publish cyber security articles on the company website.</li>
+                        <li>Build in-house security tooling, and publish <a href="#mortgage-lane-articles" style="color: var(--primary-accent);">cyber security articles</a> on the company website.</li>
                     </ul>
                 </article>
 
@@ -1719,7 +1761,7 @@
                     <p><strong>Methodology & Analysis:</strong> Synthesizes real victim testimonies with the SCAMS Checklist, the I-PACE model, and parasocial relationship psychology to design an integrated prevention blueprint.</p>
                     <div class="button-group" style="justify-content: flex-start;">
                         <a href="#lecture" class="btn btn-primary">Lecture Overview &amp; Citations</a>
-                        <a href="https://pure.southwales.ac.uk/en/activities/8th-international-conference-on-emerging-technologies-in-computin" class="btn" target="_blank" rel="noopener noreferrer">Conference Paper</a>
+                        <a href="https://pure.southwales.ac.uk/en/activities/8th-international-conference-on-emerging-technologies-in-computin" class="btn" target="_blank" rel="noopener noreferrer">Conference Presentation</a>
                     </div>
                 </article>
 
@@ -1762,6 +1804,46 @@
                     <a href="https://saeedahmed40.medium.com/snort-challenge-live-attack-6bdefc5448da" class="btn" target="_blank" rel="noopener noreferrer">Read Lab Report</a>
                 </article>
 
+                <article class="project-card" id="mortgage-lane-articles">
+                    <h3>Mortgage Lane Articles</h3>
+                    <p class="muted">Cyber security guidance I write for brokers, mortgage firms and their clients.</p>
+                    <ul class="article-list">
+                        <li>
+                            <a href="https://mortgagelane.com/articles/secure-microsoft-365-business-premium" target="_blank" rel="noopener noreferrer">How to secure Microsoft 365 Business Premium: building a cybersecurity baseline</a>
+                            <time datetime="2026-12-07">07/12/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/fca-cyber-risk-resilience-guidance" target="_blank" rel="noopener noreferrer">FCA cyber risk and resilience management: what the new guidance means for mortgage firms</a>
+                            <time datetime="2026-12-03">03/12/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/microsoft-365-outage-mortgage-sector" target="_blank" rel="noopener noreferrer">When the inbox went dark: how the November 2026 Microsoft 365 outage hit the UK mortgage sector</a>
+                            <time datetime="2026-11-30">30/11/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/ai-for-mortgage-brokers-due-diligence" target="_blank" rel="noopener noreferrer">Due diligence for mortgage brokers using AI: what to check before you trust it</a>
+                            <time datetime="2026-11-13">13/11/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/php2shell-mortgage-market" target="_blank" rel="noopener noreferrer">How PHP2Shell has affected the mortgage market</a>
+                            <time datetime="2026-11-13">13/11/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/protect-client-data-self-employed-broker" target="_blank" rel="noopener noreferrer">How to protect your clients' private information as a self-employed broker</a>
+                            <time datetime="2026-11-13">13/11/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/cyber-threats-in-mortgages" target="_blank" rel="noopener noreferrer">The most common cyber threats in mortgages and how to protect yourself</a>
+                            <time datetime="2026-11-13">13/11/2026</time>
+                        </li>
+                        <li>
+                            <a href="https://mortgagelane.com/articles/identifying-a-money-mule" target="_blank" rel="noopener noreferrer">Identifying a Money Mule</a>
+                            <time datetime="2026-11-03">03/11/2026</time>
+                        </li>
+                    </ul>
+                    <a href="https://mortgagelane.com/team/saeed-ahmed" class="btn" target="_blank" rel="noopener noreferrer">View Mortgage Lane Profile</a>
+                </article>
+
                 <article class="project-card">
                     <h3>Substack Feed & Field Notes</h3>
                     <p class="muted">Live articles on cybersecurity trends and cyberpsychology</p>
@@ -1789,7 +1871,7 @@
                 <p>This presentation represents the core themes explored in my research paper <em>"Feast on the Desperate: An Analysis of Social Engineering Attacks Exploiting Human Vulnerabilities"</em>. It highlights the psychological tactics used by attackers to manipulate individuals and the importance of awareness and targeted education in combating these threats.</p>
 
                 <div class="notice-box">
-                    <strong>[STATUS]</strong> Academic lecture presentation presented at the 8th International Conference on Emerging Technologies in Computing. Full proceedings and slide decks are accessible via the links below.
+                    <strong>[STATUS]</strong> Presented at the 8th International Conference on Emerging Technologies in Computing. The university's record of the presentation is linked below.
                 </div>
 
                 <article class="project-card">
@@ -1913,7 +1995,7 @@
                                 <img src="https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/75/04/40/75044058-8b2f-5b75-fb59-382ed4114206/9781802062748.jpg/313x0w.webp" alt="The Trading Game">
                             </a>
                             <div class="gr_grid_book_title">The Trading Game</div>
-                            <div class="gr_grid_book_author">Ryan Jones</div>
+                            <div class="gr_grid_book_author">Gary Stevenson</div>
                             <div class="gr_grid_book_rating">Rating: 4.2</div>
                         </div>
 
