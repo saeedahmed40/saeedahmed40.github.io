@@ -635,6 +635,31 @@
             filter: drop-shadow(0 6px 14px var(--accent-glow));
         }
 
+        .badge-container--dated {
+            align-items: flex-start;
+        }
+
+        .badge-link {
+            width: 150px;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .badge-caption {
+            display: block;
+            margin-top: 0.5rem;
+            font-family: var(--font-family-mono);
+            font-size: 0.78rem;
+            line-height: 1.4;
+            color: var(--light-text);
+        }
+
+        .badge-caption small {
+            display: block;
+            font-size: 0.74rem;
+            color: var(--secondary-text);
+        }
+
         .badge--round {
             border-radius: 50%;
         }
@@ -1350,40 +1375,6 @@
                     <p class="muted"><strong>Award Date:</strong> 17 June 2025</p>
                     <p class="muted"><strong>Final Grade:</strong> First Class Honours (360 Credits)</p>
                     <p>A hands-on degree covering network security, cryptography, ethical hacking, digital forensics, incident management and risk mitigation.</p>
-                    <details class="module-breakdown">
-                        <summary class="btn btn-sm">cat academic_transcript.txt</summary>
-                        <div class="module-year">
-                            <h4 style="font-family: var(--font-family-mono); color: #fff;">Year 3 (2024/2025) – Level 6 (120 Credits)</h4>
-                            <ul>
-                                <li>Secure Operations And Incident Management (IY3U001, 30 Credits) <span><strong>76%</strong></span></li>
-                                <li>Security Operations & Penetration Testing (IY3D607, 40 Credits) <span><strong>75%</strong></span></li>
-                                <li>Cyber Dissertation Project (IY3D610, 40 Credits) <span><strong>68%</strong></span></li>
-                                <li>Cyber Professional In Practice (IY3H001, 10 Credits) <span><strong>58%</strong></span></li>
-                            </ul>
-                        </div>
-                        <div class="module-year">
-                            <h4 style="font-family: var(--font-family-mono); color: #fff;">Year 2 (2023/2024) – Level 5 (120 Credits)</h4>
-                            <ul>
-                                <li>Compliance And Risk Management (IY2S510, 20 Credits) <span><strong>61%</strong></span></li>
-                                <li>Cyber Crime Research Project (IY2H511, 10 Credits) <span><strong>58%</strong></span></li>
-                                <li>Web Applications And Cloud Security (IY2S507, 20 Credits) <span><strong>50%</strong></span></li>
-                                <li>Digital Crime Scene Management (IY2S508, 20 Credits) <span><strong>50%</strong></span></li>
-                                <li>Critical Systems Infrastructure (IY2S512, 20 Credits) <span><strong>48%</strong></span></li>
-                                <li>Secure Systems (IY2T509, 30 Credits) <span><strong>46%</strong></span></li>
-                            </ul>
-                        </div>
-                        <div class="module-year">
-                            <h4 style="font-family: var(--font-family-mono); color: #fff;">Year 1 (2022/2023) – Level 4 (120 Credits)</h4>
-                            <ul>
-                                <li>Network Configuration (IY1S407, 20 Credits) <span><strong>52%</strong></span></li>
-                                <li>Cyber Security Tools And Practices (IY1S402, 20 Credits) <span><strong>49%</strong></span></li>
-                                <li>Information Security And Governance (IY1S409, 20 Credits) <span><strong>47%</strong></span></li>
-                                <li>Computer Systems & Security (IY1S403, 20 Credits) <span><strong>46%</strong></span></li>
-                                <li>Programming (IY1S408, 20 Credits) <span><strong>44%</strong></span></li>
-                                <li>Professional Practice And Employability (IY1S401, 20 Credits) <span><strong>35% (Compensated)</strong></span></li>
-                            </ul>
-                        </div>
-                    </details>
                 </article>
 
                 <article class="project-card">
@@ -1440,38 +1431,60 @@
             </div>
             <div class="section-content">
                 <h2>Credentials & Certifications</h2>
-                <p>Digital badges and certifications demonstrating defensive capability, systems administration, and ethical hacking.</p>
+                <p>Digital badges and certifications demonstrating defensive capability, systems administration, and ethical hacking. Some badges show my full name, Mohammad Saeed Ahmed.</p>
                 
-                <div class="badge-container">
-                    <a href="https://www.credly.com/earner/earned/badge/84a37d90-ded7-4f18-982e-9a4d6dc2639f" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/340x340/images/8630f885-621e-420a-bdb5-11fe53d1caf6/image.png" alt="Google Cybersecurity and CompTIA Security+ dual badge" loading="lazy">
+                <div class="badge-container badge-container--dated">
+                    <a class="badge-link" href="https://www.credly.com/badges/caa5df0a-fb79-47c1-b3ff-362f4457b543" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/ddcc63a4-8ee9-42ef-8a68-cb7e39cfbfef/blob" alt="Google Cybersecurity Professional Certificate badge" loading="lazy">
+                        <span class="badge-caption">Google Cybersecurity<small>Jul 2026</small></span>
                     </a>
-                    <a href="https://www.credly.com/badges/6cd1ca2a-05c0-4ad3-a334-e3c6eebe14db" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/340x340/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+ badge" loading="lazy">
+                    <a class="badge-link" href="https://www.credly.com/badges/84a37d90-ded7-4f18-982e-9a4d6dc2639f" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/8630f885-621e-420a-bdb5-11fe53d1caf6/image.png" alt="Google Cybersecurity and CompTIA Security+ dual credential badge" loading="lazy">
+                        <span class="badge-caption">Google + Security+<small>Jul 2026</small></span>
                     </a>
-                    <a href="https://www.credly.com/badges/fb61f0e9-ffa3-442f-b861-713a808a6c09" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/505080ad-3731-4b1d-98df-347655a45750/image.png" alt="Google Cloud Cybersecurity Certificate badge" loading="lazy">
+                    <a class="badge-link" href="https://www.credly.com/badges/6cd1ca2a-05c0-4ad3-a334-e3c6eebe14db" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+ ce badge" loading="lazy">
+                        <span class="badge-caption">CompTIA Security+<small>Jul 2026, valid to Jul 2029</small></span>
                     </a>
-                    <a href="https://www.credly.com/badges/be87d0ad-02c3-4d14-ae5d-7b3d8cc301c2" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/0bf0f2da-a699-4c82-82e2-56dcf1f2e1c7/image.png" alt="Google Cybersecurity Professional Certificate badge" loading="lazy">
+                    <a class="badge-link" href="https://www.credly.com/badges/b1474095-a6d6-470a-bdcc-a32a0206a6b1" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/122ab775-7bbd-4167-a3b5-5dd92b4e02f6/image.png" alt="Google Cloud Security Command Center skill badge" loading="lazy">
+                        <span class="badge-caption">Google Security Command Center<small>Apr 2026</small></span>
                     </a>
-                    <a href="https://www.credly.com/badges/c2a58f47-b8d8-40aa-9774-2ca92ab4ade9" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/ae2f5bae-b110-4ea1-8e26-77cf5f76c81e/GCC_badge_IT_Support_1000x1000.png" alt="Google IT Support badge" loading="lazy">
-                    </a>
-                    <a href="https://www.credly.com/badges/d28ebef8-429f-48ea-8ed0-e67a1cbfae9f" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker badge" loading="lazy">
-                    </a>
-                    <a href="https://www.credly.com/badges/e107af8a-f34d-4fc8-badd-4f223ed0ee98" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png" alt="Cisco CyberOps Associate badge" loading="lazy">
-                    </a>
-                    <a href="https://www.credly.com/users/saeedahmed40/badges" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://images.credly.com/size/680x680/images/a850079a-75bb-41e1-adae-dedfabcf597c/Professional_Certificate_-_IBM_Cybersecurity_Analyst.png" alt="IBM Cybersecurity Analyst badge" loading="lazy">
-                    </a>
-                    <a href="https://www.credly.com/users/saeedahmed40/badges#other" target="_blank" rel="noopener noreferrer">
-                        <img class="badge" src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/122222083" alt="ChromeOS Admin badge" loading="lazy">
-                    </a>
-                    <a href="https://www.credly.com/users/saeedahmed40/badges#other" target="_blank" rel="noopener noreferrer">
+                    <a class="badge-link" href="https://www.credly.com/users/saeedahmed40/badges#other" target="_blank" rel="noopener noreferrer">
                         <img class="badge" src="https://vbeventstorage.blob.core.windows.net/cert-czhurdjzznvg960s-xhpm/openbadges/badges/bd95ea60-7857-470c-9b7c-46da8b761571.png" alt="BCS Ethical IT badge" loading="lazy">
+                        <span class="badge-caption">BCS Ethical IT<small>Dec 2025, valid to 29 Dec 2026</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/fb61f0e9-ffa3-442f-b861-713a808a6c09" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/505080ad-3731-4b1d-98df-347655a45750/image.png" alt="Google Cloud Cybersecurity Certificate badge" loading="lazy">
+                        <span class="badge-caption">Google Cloud Cybersecurity<small>Mar 2025</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/d28ebef8-429f-48ea-8ed0-e67a1cbfae9f" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker badge" loading="lazy">
+                        <span class="badge-caption">Cisco Ethical Hacker<small>Jan 2025</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/66744905-94f9-41b4-9a10-0941cf19f06a" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" alt="Cisco Endpoint Security badge" loading="lazy">
+                        <span class="badge-caption">Cisco Endpoint Security<small>Nov 2024</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/d91cb18b-6515-45df-9c6e-d306311f1142" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/88316fe8-5651-4e61-a6be-5be1558f049e/image.png" alt="Cisco Networking Devices and Initial Configuration badge" loading="lazy">
+                        <span class="badge-caption">Cisco Networking Devices<small>Nov 2024</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/ace6b5af-0058-4475-bbca-a8fae3817dff" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Cisco Networking Basics badge" loading="lazy">
+                        <span class="badge-caption">Cisco Networking Basics<small>Nov 2024</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/e107af8a-f34d-4fc8-badd-4f223ed0ee98" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/a850079a-75bb-41e1-adae-dedfabcf597c/Professional_Certificate_-_IBM_Cybersecurity_Analyst.png" alt="IBM Cybersecurity Analyst badge" loading="lazy">
+                        <span class="badge-caption">IBM Cybersecurity Analyst<small>Jul 2024</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/93eaa95a-58ed-458e-9ef8-44e064e5d44a" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/53f37f83-04a1-4935-9b1e-21a99cc6e1b2/CyberOpsAssoc.png" alt="Cisco CyberOps Associate badge" loading="lazy">
+                        <span class="badge-caption">Cisco CyberOps<small>May 2024</small></span>
+                    </a>
+                    <a class="badge-link" href="https://www.credly.com/badges/c2a58f47-b8d8-40aa-9774-2ca92ab4ade9" target="_blank" rel="noopener noreferrer">
+                        <img class="badge" src="https://images.credly.com/size/340x340/images/ae2f5bae-b110-4ea1-8e26-77cf5f76c81e/GCC_badge_IT_Support_1000x1000.png" alt="Google IT Support badge" loading="lazy">
+                        <span class="badge-caption">Google IT Support<small>Feb 2024</small></span>
                     </a>
                 </div>
                 <div style="text-align: center;">
@@ -1495,8 +1508,8 @@
             <div class="section-content">
                 <div class="cissp-header-row">
                     <h2>CISSP Profile</h2>
-                    <span class="card-status" title="1-Year Waiver via First-Class BSc (Hons) Applied Cyber Security & CompTIA Security+">
-                        WAIVER_ACTIVE: +1.00 YR (BSc / Sec+)
+                    <span class="card-status" title="1-year waiver via BSc (Hons) Applied Cyber Security">
+                        WAIVER: +1.00 YR (BSc)
                     </span>
                 </div>
 
@@ -1504,7 +1517,7 @@
                     <!-- Left Column: 8-Domain Radar Chart -->
                     <article class="project-card cissp-radar-card">
                         <div class="cissp-card-meta">
-                            <span>[01] CBK 8-DOMAIN MATRIX</span>
+                            <span>[01] 8-DOMAIN SELF-ASSESSMENT</span>
                             <span class="tag">CLICK_NODE_TO_INSPECT</span>
                         </div>
 
@@ -1528,9 +1541,6 @@
                         <article class="project-card">
                             <div class="cissp-card-meta">
                                 <span><span class="terminal-dot-status" style="width: 7px; height: 7px; margin-right: 5px;"></span>[02] ACCRUED EXPERIENCE</span>
-                                <button type="button" class="btn btn-sm" id="cisspCreditToggle" style="padding: 2px 7px; font-size: 0.7rem;" title="Include USW Cyber Clinic FTE equivalent (2022–2025)">
-                                    +USW Clinic: OFF
-                                </button>
                             </div>
 
                             <div class="cissp-metric-value">
@@ -1583,11 +1593,11 @@
                         <article class="project-card">
                             <div class="cissp-card-meta">
                                 <span>[04] CERTIFICATION PATHWAY</span>
-                                <span class="tag">ISC2_READY</span>
+                                <span class="tag">IN_PROGRESS</span>
                             </div>
-                            <h3 style="margin-bottom: 0.75rem; font-size: 1.25rem;">Associate of ISC2 Eligible</h3>
+                            <h3 style="margin-bottom: 0.75rem; font-size: 1.25rem;">Working Towards CISSP</h3>
                             <ul class="skills-list">
-                                <li>Exam Eligible Now</li>
+                                <li>Exam Not Yet Taken</li>
                                 <li>Tenure Accruing Daily</li>
                                 <li>6-Yr Window Post-Pass</li>
                             </ul>
@@ -1621,17 +1631,14 @@
                         <span class="dates">[May 2026 - Present]</span>
                     </div>
                     <ul class="muted">
-                        <li>Designed and implemented least-privilege user access controls within Microsoft 365.</li>
-                        <li>Audited network topology and deployed VLAN segmentation rules via Omada systems to isolate critical nodes.</li>
-                        <li>Established centralized endpoint patch management schedules to sustain zero-day resilience.</li>
-                        <li>Hardened corporate routers, managed switches, and Wi-Fi access infrastructure against lateral movement.</li>
-                        <li>Mapped internal policies, incident procedures, and controls to Cyber Essentials and ISO/IEC 27001 standards.</li>
-                        <li>Rolled out phishing-resistant passwordless authentication and risk-based Conditional Access across the Microsoft 365 tenant.</li>
-                        <li>Led the migration of email security to native Microsoft 365 protection, with message encryption and sensitivity-label data classification.</li>
-                        <li>Secured BYOD mobile access with app protection policies aligned to FCA expectations for handling client data.</li>
+                        <li>Control who can access which systems, and strengthen how people sign in.</li>
+                        <li>Protect client data on company computers and on the mobile devices people use for work.</li>
+                        <li>Manage network security and keep devices and software up to date.</li>
+                        <li>Map policies, incident procedures and controls to Cyber Essentials and ISO/IEC 27001.</li>
                         <li>Run phishing simulations and security awareness training for staff and self-employed advisers.</li>
-                        <li>Maintain the firm's risk register, including supplier contract reviews and managed-service-provider oversight.</li>
-                        <li>Build in-house tooling for device and vulnerability monitoring, and publish cyber security guidance articles on the company website.</li>
+                        <li>Maintain the risk register and review supplier contracts.</li>
+                        <li>Plan how the firm would respond to a cyber incident and report it to the FCA.</li>
+                        <li>Build in-house security tooling, and publish cyber security articles on the company website.</li>
                     </ul>
                 </article>
 
@@ -1703,7 +1710,7 @@
             </div>
             <div class="section-content">
                 <h2>Research & Case Studies</h2>
-                <p>Peer-reviewed output, technical breach post-mortems, and investigations into threat engineering.</p>
+                <p>Papers, technical breach post-mortems, and investigations into threat engineering.</p>
 
                 <article class="project-card">
                     <h3>Feast on the Desperate: An Analysis of Social Engineering Attacks</h3>
@@ -1725,7 +1732,7 @@
 
                 <article class="project-card">
                     <h3>Under the Hood of the Blockchain: Forensic Analysis, Obfuscation Vectors, and Evolving Global Regulatory Frameworks</h3>
-                    <p class="muted">Preprint, Research Square: <time datetime="2026-11-25">25/11/2026</time> &middot; Ahmed, Rawindaran &amp; Ward</p>
+                    <p class="muted">Preprint, Research Square: <time datetime="2026-11-25">25/11/2026</time> &middot; Ahmed, Rawindaran &amp; Ward &middot; Not yet peer reviewed</p>
                     <p>Tests whether blockchain address-clustering still traces funds once criminals use peel chains, cross-chain swaps and zero-knowledge mixers, and argues that regulation of fiat off-ramps is increasingly closing those evasion routes.</p>
                     <a href="https://doi.org/10.21203/rs.3.rs-11549885/v1" class="btn" target="_blank" rel="noopener noreferrer">Read Preprint (DOI)</a>
                 </article>
@@ -1733,7 +1740,7 @@
                 <article class="project-card">
                     <h3>Metaverse & Exposure of Children to the Dark Corners of the Internet</h3>
                     <p><span class="card-status">RESEARCH_IN_PROGRESS</span></p>
-                    <p>Investigates immersive social VR architectures (such as VRChat), identifying unmoderated communication channels, groomer mechanics, simulated violence vectors, and architectural policy mitigations.</p>
+                    <p>Investigates immersive social VR architectures (such as VRChat), the risks children face there, and the safeguards that could reduce them.</p>
                 </article>
 
                 <article class="project-card">
@@ -1966,7 +1973,7 @@
                     </div>
 
                     <div class="form-group">
-                        <label class="form-label" for="message">&gt; PAYLOAD --encrypted-body:</label>
+                        <label class="form-label" for="message">&gt; PAYLOAD --message-body:</label>
                         <textarea id="message" name="message" rows="5" placeholder="Your dispatch message here..." required></textarea>
                     </div>
 
@@ -1983,7 +1990,7 @@
     <footer>
         <div class="footer-status">
             <span class="terminal-dot-status"></span>
-            <span>SYSTEM INTEGRITY: NORMAL | ZERO VULNERABILITIES DETECTED</span>
+            <span>SYSTEM STATUS: ONLINE</span>
         </div>
         <div class="button-group">
             <a href="https://www.linkedin.com/in/saeedahmed40" class="btn btn-sm" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -2076,27 +2083,21 @@
             // Mortgage Lane Cybersecurity Officer start date (20 May 2026)
             const CAREER_START = new Date('2026-05-20T09:00:00Z');
 
-            // Optional documented FTE credit from USW Cyber Clinic (2022 - 2025)
-            const USW_CLINIC_FTE_MONTHS = 7.5;
-            let includeClinicCredit = false;
-
             const accruedYearsEl = document.getElementById('cisspAccruedYears');
             const tenureBarEl = document.getElementById('cisspTenureBar');
             const pctInsideEl = document.getElementById('cisspPctInside');
             const pctOutsideEl = document.getElementById('cisspPctOutside');
             const remainingTextEl = document.getElementById('cisspRemainingText');
             const projectedDateEl = document.getElementById('cisspProjectedDate');
-            const creditToggleBtn = document.getElementById('cisspCreditToggle');
 
             function updateExperienceTimeline() {
                 const now = new Date();
                 const elapsedDays = Math.max(0, (now - CAREER_START) / MS_PER_DAY);
                 const paidMonths = elapsedDays / AVG_DAYS_PER_MONTH;
 
-                const priorMonths = includeClinicCredit ? USW_CLINIC_FTE_MONTHS : 0;
                 const totalCreditedMonths = Math.min(
                     STANDARD_REQUIRED_MONTHS,
-                    BSC_WAIVER_MONTHS + paidMonths + priorMonths
+                    BSC_WAIVER_MONTHS + paidMonths
                 );
 
                 const totalYears = totalCreditedMonths / 12;
@@ -2132,14 +2133,6 @@
                     remainingMonths > 0 ? `Est. Full CISSP: ${targetFormatted}` : 'Endorsement Ready';
             }
 
-            if (creditToggleBtn) {
-                creditToggleBtn.addEventListener('click', function () {
-                    includeClinicCredit = !includeClinicCredit;
-                    this.textContent = includeClinicCredit ? '+USW Clinic: ON (+7.5m)' : '+USW Clinic: OFF';
-                    updateExperienceTimeline();
-                });
-            }
-
             updateExperienceTimeline();
 
             const domains = [
@@ -2153,25 +2146,25 @@
                     code: 'D2',
                     name: 'Asset Security',
                     score: 80,
-                    detail: 'Data security & DLP enforcement across Microsoft 365, UK GDPR regulatory scoping, and hardware/endpoint lifecycle governance.'
+                    detail: 'Data classification and protection, UK GDPR scoping, and device lifecycle governance.'
                 },
                 {
                     code: 'D3',
                     name: 'Security Architecture & Eng',
                     score: 70,
-                    detail: 'Zero Trust segmentation, network hardening, secure-by-design system architecture, and cryptographic/blockchain forensics research at MRes level.'
+                    detail: 'Zero Trust segmentation, network hardening, secure-by-design system architecture, and cryptographic/blockchain forensics research at MSc by Research level.'
                 },
                 {
                     code: 'D4',
                     name: 'Communication & Network Sec',
                     score: 70,
-                    detail: 'Audited network topology and deployed VLAN segmentation via Omada systems to isolate critical nodes; hardened routers, managed switches, and Wi-Fi infrastructure.'
+                    detail: 'Network audits, segmentation to isolate critical systems, and hardening of network equipment.'
                 },
                 {
                     code: 'D5',
                     name: 'Identity & Access Management',
                     score: 80,
-                    detail: 'Designed and implemented least-privilege user access controls, Entra ID Conditional Access, MFA rollouts, and authentication frameworks.'
+                    detail: 'Least-privilege access controls, multi-factor authentication, and joiner and leaver processes.'
                 },
                 {
                     code: 'D6',
@@ -2183,7 +2176,7 @@
                     code: 'D7',
                     name: 'Security Operations',
                     score: 75,
-                    detail: 'Centralized endpoint patch management schedules for zero-day resilience, SIEM & event monitoring, incident response investigations, and desktop support.'
+                    detail: 'Patch management, event monitoring, incident response investigations, and desktop support.'
                 },
                 {
                     code: 'D8',
